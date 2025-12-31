@@ -1098,6 +1098,7 @@ export function createApp(): express.Application {
     });
     // Handle 404s
     app.use((req, res) => {
+        console.log("yeah triggered ho rha hai bro")
         logger.warn(`❌ 404 - Not found: ${req.method} ${req.path}`);
         res.status(404).json({
             error: 'Not Found',

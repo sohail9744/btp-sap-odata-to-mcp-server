@@ -47,10 +47,11 @@ export class DestinationService {
      * Get destination for API execution (uses JWT token if provided)
      */
     async getExecutionDestination(jwtToken?: string): Promise<HttpDestination> {
+       
         const destinationName = this.config.get('sap.executionDestinationName',
             this.config.get('sap.destinationName', 'SAP_SYSTEM'));
 
-        this.logger.debug(`Fetching execution destination: ${destinationName}`);
+        this.logger.debug(`✅ ✅ ✅ ✅ Fetching execution destination: ${destinationName}`);
         return this.getDestination(destinationName, jwtToken);
     }
 

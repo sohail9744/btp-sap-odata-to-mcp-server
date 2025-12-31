@@ -100,9 +100,9 @@ export class SAPToolRegistry {
                 if (!disableReadEntityTool) {
                     this.registerReadEntityTool(service, entityType);
                 }
-                if (entityType.creatable) this.registerCreateEntityTool(service, entityType);
-                if (entityType.updatable) this.registerUpdateEntityTool(service, entityType);
-                if (entityType.deletable) this.registerDeleteEntityTool(service, entityType);
+                if (entityType?.creatable) this.registerCreateEntityTool(service, entityType);
+                if (entityType?.updatable) this.registerUpdateEntityTool(service, entityType);
+                if (entityType?.deletable) this.registerDeleteEntityTool(service, entityType);
             }
         }
     }
